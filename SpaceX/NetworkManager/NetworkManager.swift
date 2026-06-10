@@ -20,3 +20,7 @@ final class NetworkManager: Sendable, NetworkProtocol{
         return nil
     }
 }
+
+func parseData(){
+    //TODO: Need to implement that
+}
